@@ -1,0 +1,5 @@
+Run ID,Width (alpha),Input Res,Params (M),MACs (M),"CPU Latency (ms, BS=1)",Val Top-1 (%),Top-1 Acc (%),Drive Checkpoint File,CPU
+W-01,0.35,128x128,0.409,22.7,10.98,82.7,82.14,mbv2_w035_r128_best.pt,Intel(R) Xeon(R) CPU @ 2.00GHz
+W-02,0.5,128x128,0.7,36.1,12.05,84.96,84.83,mbv2_w050_r128_best.pt,Intel(R) Xeon(R) CPU @ 2.00GHz
+W-03,0.75,128x128,1.368,75.5,15.95,88.06,87.54,mbv2_w075_r128_best.pt,Intel(R) Xeon(R) CPU @ 2.00GHz
+W-04,1.0,128x128,2.237,106.5,18.01,88.58,88.4,mbv2_w100_r128_best.pt,Intel(R) Xeon(R) CPU @ 2.00GHz
